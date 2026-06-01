@@ -1,0 +1,65 @@
+{
+  "name": "Chris Altonji",
+  "current_role": "Systems Engineer / MBSE Expert",
+  "years_experience": 13,
+  "summary": "Systems engineer with 13 years of experience in defense and aerospace. Expert in Model-Based Systems Engineering (MBSE), SysML, and enterprise tool integration. Transitioning to AI implementation roles. Built production AI applications using the Anthropic API with tool use, prompt caching, and streaming.",
+  "experience": [
+    {
+      "role": "Systems Engineer / Internal MBSE Consultant",
+      "company": "Defense Contractor",
+      "duration": "10+ years",
+      "highlights": [
+        "Led MBSE adoption across multiple programs, managing teams of up to 20 engineers",
+        "Architected tool integrations between Cameo Systems Modeler and enterprise engineering tools",
+        "Developed data migration processes transforming thousands of DOORS objects into Cameo model-based schemas",
+        "Served as internal modeling consultant advising program managers on model-based SE environments",
+        "Designed metamodels and enterprise-level modeling processes adopted across the organization"
+      ]
+    },
+    {
+      "role": "Modeling Lead (Incoming)",
+      "company": "Commercial Helicopter Program",
+      "duration": "Current",
+      "highlights": [
+        "Standing up fully model-based systems engineering environment for new aircraft program",
+        "Contributing to systems engineering management plan",
+        "Supporting chief engineers on system architecture decisions and tool integrations",
+        "Program scaling from 3 to 25 systems engineers"
+      ]
+    }
+  ],
+  "ai_experience": [
+    "Built Interview Prep Agent CLI using Anthropic API with tool use, prompt caching, and multi-turn conversations",
+    "Implemented parallel and sequential tool calling patterns for automated analysis workflows",
+    "Designed production error handling with graceful degradation for AI tool failures",
+    "Completed Anthropic API course covering prompt engineering, tool use, and evaluation",
+    "Building golf data aggregation app with AI-powered analysis using Claude Code as implementation layer"
+  ],
+  "technical_skills": [
+    "Anthropic Claude API (tool use, streaming, prompt caching, structured outputs)",
+    "Python",
+    "React Native",
+    "TypeScript",
+    "SysML v1 (all 4 OCSMP certifications)",
+    "SysML v2 (certified, working group member)",
+    "Cameo Systems Modeler / MagicDraw",
+    "IBM DOORS",
+    "Systems architecture and integration"
+  ],
+  "certifications": [
+    "OCSMP Model User",
+    "OCSMP Model Builder",
+    "OCSMP Model Builder Advanced",
+    "OCSMP SysML v1 (all 4 levels)",
+    "SysML v2 Certified"
+  ],
+  "leadership": [
+    "Managed team of 20 modelers/engineers with designated deputies and specialized subteams",
+    "Currently managing 2 modelers on data transformation project",
+    "Preparing to scale team from 3 to 25 on helicopter program",
+    "Internal consultant advising program managers across the organization"
+  ],
+  "education": [
+    "Bachelor's in Engineering (specific field TBD)"
+  ]
+}
